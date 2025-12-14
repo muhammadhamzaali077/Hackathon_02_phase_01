@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ (as specified in constitution) + Standard library only with minimal external dependencies; UV package manager if needed (001-todo-app-spec)
+- In-memory only (no file persistence or database connections per constitution) (001-todo-app-spec)
+
+## Recent Changes
+- 001-todo-app-spec: Added Python 3.13+ (as specified in constitution) + Standard library only with minimal external dependencies; UV package manager if needed
